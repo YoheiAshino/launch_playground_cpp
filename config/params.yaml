@@ -1,0 +1,4 @@
+parameter_node:
+  ros__parameters:
+    gain: 2.0
+    publish_rate_ms: 200
